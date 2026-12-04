@@ -4,8 +4,7 @@
                       "path":  "openmohaa.exe",
                       "sha256":  [
                                      "33ba0ca1ec9031c6fefd1e0ef190c25f6dc7f9a3e3970104a77731ff0cfa1ca8",
-                                     "6863a3a444d39b3089a15e1d61746fdf11125cbd918298f33385b884a5978378",
-                                     "ED66D6C7DD0F97FC5328CCB366BF6FC4E22076BC4AEA1AD4FFEE4BEDBE04ED77"
+                                     "6863a3a444d39b3089a15e1d61746fdf11125cbd918298f33385b884a5978378"
                                  ],
                       "required":  true
                   },
@@ -13,8 +12,7 @@
                       "path":  "renderer_opengl1.dll",
                       "sha256":  [
                                      "53e7aaf80bde8507676ed43efe4a5930f6f2d7e6fcace8d4ab4cd83a529a3796",
-                                     "984c798f6807304690290666ac853e4425547e26138efdd8f53dadf00d77424f",
-                                     "F83FAD68CA17C08FF7A976D8FD3AFE1C8F86F318F8960028B37B388B0D9BB4AE"
+                                     "984c798f6807304690290666ac853e4425547e26138efdd8f53dadf00d77424f"
                                  ],
                       "required":  true
                   },
@@ -30,8 +28,7 @@
                       "path":  "cgame.dll",
                       "sha256":  [
                                      "65776fc5c84c72876c9a639daf5fca049373fba00a0240df4b0e9afcb252030a",
-                                     "143a1ad0478545da9b7cfa86321c47d91e09a210984265cf1ea8ec5a09f97732",
-                                     "CC19DC252E3448056441F9DC9FD5EF208293606E2D1EAC1A0667E62483C0961D"
+                                     "143a1ad0478545da9b7cfa86321c47d91e09a210984265cf1ea8ec5a09f97732"
                                  ],
                       "required":  true
                   },
